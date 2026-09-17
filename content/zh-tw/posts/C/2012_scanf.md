@@ -32,7 +32,7 @@ int sscanf(char *, format, argument pointer list)
 % * n modifier type
 ```
 
-### type 整理如下：
+### type 整理如下
 
 | type character | input | argument |
 |:-|:-|:-|
@@ -69,7 +69,7 @@ scanf("%d%n", &a, &n);
 %[a-z] 表示match到a-z中任意字元  
 %[^aeiou1-9] 表示match到並非aeiou和1－9字元  
 
-### *n 規則：
+### *n 規則
 * *決定這筆資料是否要存入argument 中
 * n 決定要讀入多少個char     
 ```c

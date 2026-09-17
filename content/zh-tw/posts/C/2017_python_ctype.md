@@ -46,7 +46,7 @@ ctypes 有數種不同的載入方式，差別在於不同的 call convention
 
 載入之後就可以直接call 了，有沒有這麼猛(yay)  
 
-## 參數處理：
+## 參數處理
 
 ctypes 中定義了幾乎所有 C 中出現的基本型別，可[參考說明文件表格](https://docs.python.org/2/library/ctypes.html#fundamental-data-types)，
 None 對應 C 的NULL
@@ -73,7 +73,7 @@ POINTER(c_int)
 ```
 那用 `c_char_p` 這種在C 中可以轉型過去的型態也無法被接受。  
 
-## 回傳值：
+## 回傳值
 
 restype 則是定義 C 函式的 return type，因為我的函式都回傳預設的 c\_int ，所以這部分不需要特別設定。  
 比較令我驚豔的是，ctypes 另外有 errcheck 的屬性，這部分同restype 屬性，只是在檢查上比較建議使用errcheck。  
@@ -94,7 +94,7 @@ def errcheck(result, func, args):
 libcoffee.errcheck = errcheck
 ```
 
-## 衍生型別：
+## 衍生型別
 
 ctypes 另外提供四種衍生型別
 

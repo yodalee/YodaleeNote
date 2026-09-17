@@ -11,7 +11,7 @@ series: null
 
 ![still](/images/movie/spiderverse.jpg)
 
-## 總評：
+## 總評
 
 9/10
 
@@ -21,7 +21,7 @@ series: null
 **非看不可**  
 <!--more-->
 
-## 細評：
+## 細評
 
 星期二晚上去信義威秀看了之前沒看，現在因為得獎重新上映的蜘蛛人：新宇宙。
 

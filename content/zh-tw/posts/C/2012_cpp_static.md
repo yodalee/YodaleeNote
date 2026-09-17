@@ -19,7 +19,7 @@ series: null
 
 總歸三種使用方式，都是要在程式的各處中使用共有的一份資料，下面針對三種使用方式，分別寫明使用方法及使用的時機：   
 
-## global 變數：
+## global 變數
 
 在global 的地方使用static，可以讓該變數由程式的全域變數變成檔案內的全域變數，使用static的全域變數幾乎永遠是好習慣，
 畢竟其他程式設計師在用你的程式時只想把你的程式當黑箱子，要是哪個全域變數名字相衝……那大概不是一兩個幹字可以解決的問題，
@@ -53,7 +53,7 @@ void foo(){
 }
 ```
 
-## class member ：
+## class member 
 
 在class裡使用，其功用在於，這個class產生的任何一個 instance，都可看到static的變數或函數。  
 比如說我project寫的基因演算法的程式，經由隨機產生了10000個子代，每個子代都要對某一筆測試資料進行處理，看看結果好不好；
@@ -89,6 +89,6 @@ static function是類似的事情，每一個class都可以取用這個function�
 據說static member最常用的地方是統計目前程式中生成了幾個object，在 constructor 中對static member+1，destruct的時候-1，
 不過作者到目前還是沒遇到相關的場合，所以…就算了吧，能用就好。  
 
-## 致謝：
+## 致謝
 
 本篇文章，感謝 GodGodMouse 大大的指導。 

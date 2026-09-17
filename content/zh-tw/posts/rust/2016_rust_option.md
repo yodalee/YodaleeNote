@@ -87,7 +87,7 @@ C語言和允許Null 的語言大概就像：
 
 > 女友的名字嗎，嘿qcl 呀，你有可能沒有女友噢，最好處理一下  
 
-## 參考資料：
+## 參考資料
 
 [rust option 相關文件](https://doc.rust-lang.org/std/option/)  
 [Option\_type](https://en.wikipedia.org/wiki/Option_type)  

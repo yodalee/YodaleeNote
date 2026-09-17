@@ -16,7 +16,7 @@ series: null
 直到 228 紀念日我又花了點時間大調了一次格式，這篇文就用來記錄一下這半年做了什麼。
 <!--more-->
 
-## 版型 PaperMod：
+## 版型 PaperMod
 
 最大的一個變化，當屬我又換了一次版型，從本來的 [silhouette-hugo](https://themes.gohugo.io/silhouette-hugo/) 換成
 [PaperMod](https://themes.gohugo.io/hugo-papermod/)
@@ -35,7 +35,7 @@ series 可能比上面幾個有點用，但也只限於同系列文，不管喜�
 
 總之，大概花了 227 一天的時間調整版型，接著馬上就上線啦。
 
-## Python script 檢查 code block：
+## Python script 檢查 code block
 
 hugo 的 code block (```) 會被轉成 html 的 pre tag，而這個 tag 裡面的底線 _ 是不需要跳脫的，
 因為我先前是用 [markdownify](https://pypi.org/project/markdownify/) 把文字直接 markdown 化，
@@ -72,7 +72,7 @@ def main():
     process(f)
 ```
 
-## 自動生成系列文目錄與連結：
+## 自動生成系列文目錄與連結
 小弟喜歡系列文，這裡有兩個自幹出來的 code ，可以在有 series 分類的文章下面，自動產生目錄跟上/下篇文的連結：
 
 * layouts/partials/series-toc.html

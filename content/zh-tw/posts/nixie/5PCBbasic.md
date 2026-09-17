@@ -49,7 +49,7 @@ Solder Mask 是[阻焊層](https://www.researchmfg.com/2017/07/soldermask/)。
 Paste Mask 焊膏防護層。  
 焊膏防護層它的目的是要在機器生產的時候貼 SMD 用的，因為我們是手焊所以可以不要管它，這層是在上錫膏的時候，依照這層的負片做成鋼板，把鋼板放在電路板上面之後塗錫膏再移除鋼板，所以造成錫膏層是正片的結果，詳細可以參考[這部影片](https://www.youtube.com/embed/BHVm-fQJPa4)。  
 
-### RatLines：
+### RatLines
 
 這個是畫完 schematic 的時候 easyEDA 自動幫你產生的，標示哪個節點要走去哪個節點，理論上再畫完所有走線之後，應該只有 GND 的 Ratlines 會顯示出來；上完鋪銅之後則是完全不會有 RatLines。  
 

@@ -104,10 +104,10 @@ if (player.getGameMode() != GameMode.CREATIVE) {
 ```
 Build大體上的實作就是這樣，其實不算太難。 Break的部分，因為牽扯到手中工具耐久的問題，也許下次再來寫=w=。  
 
-## Demo：
+## Demo
 {{< youtube pc9FjvXC7kY >}}
 
-## 原始碼：
+## 原始碼
 本程式公開所有原始碼，歡迎修改後丟pull request，這樣我也不用想break方塊怎麼寫了(誤)  
 [FastBuild](https://github.com/lc85301/FastBuild)
 

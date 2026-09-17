@@ -21,7 +21,7 @@ forkme: ADSToOrigin
 裡面找到 [qtiplot 這個開源繪圖軟體](https://www.qtiplot.com/)，跟Origin的功能幾乎差不多。  
 <!--more-->
 
-## 問題簡述：
+## 問題簡述
 
 這裡遇到一個有點機車的問題：  
 平常我們在ADS這套軟體畫好圖之後，如果用ADS再export成txt file，就會變成類似下面的格式：  
@@ -49,7 +49,7 @@ freq S(1,1) S(2,1)
 ```
 俗話說得好：科技始終始於惰性，與其用Excel打開檔案然後一欄一欄複製貼上，不如寫個script來解決 =b。  
 
-## 解決方案：
+## 解決方案
 
 最後還是用我們的老朋友python，實際譔寫時間約30分，超快der；會慢主要是在查zip的寫法；實際內容大概也只有zip比較有趣。  
 
@@ -105,7 +105,7 @@ sweepvar1=var1_1,sweepvar2=var2_1, …sweepvar_n-1=varn-1_1
 目前有一個已知難防的bug是，顯示的變數名稱不能有空白在裡面，因為斷詞是以空白為基準(好像也沒有更好的斷詞方試)，
 有空白的變數名稱會造成tital產生錯誤，目前無解。只能要使用者不用掃有空白的變數名稱，例如： `I_Proble[0, ::]`  
 
-## windows版本：
+## windows版本
 
 在改windows版本的部分，則是把本來要吃參數的script改成吃使用者輸入的內容。  
 照著的幫助，首先先安裝python和 [py2exe](http://www.py2exe.org/)，利用py2exe把python script轉成exe檔。  
@@ -126,10 +126,10 @@ python setup.py py2exe
 在windows下最好的使用方式：把要轉換的檔案拖到exe檔上面。  
 測試之後發現，在windows上把檔案拖到exe檔上面，等同將被拖的檔案路徑當成argv參數傳入，因此程式改為輸入參數為要修改的檔名即可。  
 
-## 原始碼公開：
+## 原始碼公開
 這個script已經公開在[我的github](https://github.com/lc85301/ADSToOrigin)上，歡迎大家給feedback或來pull request。  
 
-## 執行檔下載：
+## 執行檔下載
 
 剛好建了自己的網站，就順便把下載連結丟到網站上來：
 [ADS2Origin](/download/ADS2Origin.zip)
