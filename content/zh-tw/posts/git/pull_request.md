@@ -104,5 +104,5 @@ git rebase upstream/master
 
 以上，祝大家pull request愉快，大家快點來開發各種open source project  
 
-## 致謝：
+## 致謝
 本文感謝AZ大神及QCL大神的指導。

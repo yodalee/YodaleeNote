@@ -18,13 +18,13 @@ minecraft升級到1.5之後，多了很多新的紅石元件，其中包括可�
 
 最終設計的minecraft時鐘共有兩個主要部分，分別為：差動雙投擲計時器、雙比較器實現計數器(counter)．本文將分為以下幾個部分：   
 
-## 1. minecraft 時間及sensor介紹：
+## 1. minecraft 時間及sensor介紹
 
 minecraft 一天有現實的 20 分鐘，共分為 24000 個基本時間單位 ticks，ticks 設為0時相當於每日早上６點。
 sensor 的部分，固定每天 22500 ticks 到 13500 ticks 會發出信號，其他時間則不發射，信號強度依日光強度有所不同。   
 詳細資料請參考：[minecraft wiki daylight sensor]({{< relref "#reference" >}})。  
 
-## 2. 差動雙投擲計時器之設計：
+## 2. 差動雙投擲計時器之設計
 
 過去minecraft上常難以實現長時間的delayer，可行的辦法包括用rail+detect rail、dispensor+蜘蛛網、鐵路+流水回收[(4)]({{< relref "#reference" >}})等、活塞循環[(5)]({{< relref "#reference" >}})等；但一般 rail+detect rail 需要相當大的面積來達成長delay，一般大小下 delay 只有約10-20秒，且重登入時不容易reset；dispensor+蜘蛛網、鐵路+流水回收則不夠精確，delay時間的可調長度與可調精度不佳；活塞循環相較之下較為可行，但拉到四角的紅石信號容易造成信號線相當複雜，一般體積也較大。     
 本文提出之差動雙投擲計時器，除了能精確計時外，還具有容易reset、停止、可調長度相當廣及所佔體積相當小等好處，主要的參考來源為[SCAMP全自動造山機]({{< relref "#reference" >}})。     
@@ -51,7 +51,7 @@ sensor 的部分，固定每天 22500 ticks 到 13500 ticks 會發出信號，�
 ![compact_version](/images/minecraft/timer/compact_version.jpg)
 ![compact_version2](/images/minecraft/timer/compact_version2.jpg)
 
-## 3. 雙比較器實現計數器之設計：
+## 3. 雙比較器實現計數器之設計
 
 由於上述差動雙投擲計時器的輸出端，只能隨時間輸出長週期的1/0信號，因此輸出端先接入一個上升/下降緣檢測電路(edge detector)，產生短脈衝；再接入計數器計算短脈衝的數量，以達成隨不同時間輸出不同信號的能力。   
 
@@ -65,7 +65,7 @@ sensor 的部分，固定每天 22500 ticks 到 13500 ticks 會發出信號，�
 這個用骨粉來放最容易了。  
 ![level_generator](/images/minecraft/timer/level_generator.jpg)
 
-## 4. 設計展示：
+## 4. 設計展示
 
 最終時鐘設計如下圖所示：   
 ![complete](/images/minecraft/timer/complete.jpg)

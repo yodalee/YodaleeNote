@@ -12,7 +12,7 @@ series: null
 
 ![still](/images/movie/independenceday.jpg)
 
-## 總評：
+## 總評
 
 8/10
 
@@ -22,7 +22,7 @@ series: null
 **非看不可**  
 <!--more-->
 
-## 細評：
+## 細評
 
 這片就不防雷了，都 24 年前的電影還能被雷真的是算你厲害www。
 

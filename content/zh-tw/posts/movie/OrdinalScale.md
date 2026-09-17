@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/ordinalscale.jpg)
 
-## 總評：
+## 總評
 
 8/10
 
@@ -20,7 +20,7 @@ series: null
 **非看不可**  
 <!--more-->
 
-## 細評：
+## 細評
 
 今天下午去信義威秀看了SAO ordinal scale新的劇場版，也算趕個首映了，感謝 JJL 大大請我電影票，讓小弟只付30 就看了一場，片長接近兩個小時，看到後來其實有點煩。
 

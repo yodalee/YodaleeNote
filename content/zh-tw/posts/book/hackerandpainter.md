@@ -51,7 +51,7 @@ images:
 
 整體來說，這本書還是可以看，不過我覺得不太需要太過認真，選幾章看起來有趣的章節讀就好了，不過話說回來這本書好像已經絕版了，只能看網路上的[電子全文](http://www.bussigel.com/systemsforplay/wp-content/uploads/2014/05/Hackers-and-Painters.pdf)了。
 
-## 相關資料：
+## 相關資料
 
 paul graham 的[個人網頁](http://www.paulgraham.com)  
 viaweb條目:    <https://en.wikipedia.org/wiki/Viaweb>   

@@ -40,7 +40,7 @@ update Update dependencies listed in Cargo.lock
 一般最常用的組合，大概就是 new, build, run 三個基本指令，用來初始、編譯、執行，預設會用src/main.rs當作預設的編譯目標，
 並建構在target資料夾內，下面是其他的功能：  
 
-## 相依套件：
+## 相依套件
 
 如果要用到其他的套件，把相依的套件名字填入Cargo.toml裡面，以下幾種寫法都可以，第一種是最常見的：   
 ```toml
@@ -64,14 +64,14 @@ Cargo build 的時候會自動去檢查相依性套件，從它的git repository
 簽出的版本會寫進Cargo.lock，如果把Cargo.lock 傳給別人，他們就只之後就能用這個版本建構，如果要更新Cargo.lock 的話，
 就要用cargo update 來更新相依的套件，或用cargo update -p package指定更新某套件。   
 
-## 使用本地套件：
+## 使用本地套件
 
 如果需要修相依套件裡面的bug，cargo 可以指定用本地的套件，而非簽出在.cargo 裡面的套件，只要在project 往上到根目錄的任一個地方，產生一個.cargo 的目錄，並在裡面建立config 檔，標示local project 的Cargo.toml 所在：  
 ```toml
 paths = ['path to local project']
 ```
 
-## 測試：
+## 測試
 
 cargo test 會執行在src 跟tests 裡面的測試，也就是有#[test] attribute 的，算是一個不錯小工具。  
 
@@ -101,6 +101,6 @@ git = "https://github.com/servo/rust-azure"
 <https://github.com/servo/mozjs/pull/29>  
 <https://github.com/servo/servo/pull/4998>  
 
-## 參考資料：
+## 參考資料
 * [cargo](http://doc.crates.io/guide.html)
 * [crates.io](https://crates.io/)

@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/intothedarkness.jpg)
 
-## 總評：
+## 總評
 
 5.5/10
 
@@ -20,7 +20,7 @@ series: null
 非看不可  
 <!--more-->
 
-## 細評：
+## 細評
 
 上星期五上映的ST12，身為老trekkier當然不能錯過，而且同樣JJ abrams導的ST11是部還不錯的作品，立馬星期六就去看了。  
 我對這部電影的評價其實普普，遠遜於ST11的表現。  

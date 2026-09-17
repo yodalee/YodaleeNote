@@ -122,7 +122,7 @@ Disassembly of section .text:
 這份rust code 裡面有用到大量的rust attribute，也就是function 前的#[attribute]，這也可以另外寫一篇文……   
 啊感覺挖了自己一堆坑，要趕快填坑了OAO。   
 
-## 結語：
+## 結語
 
 在這篇文我試著解釋如何用rust 撰寫嵌入式系統程式，結論當然是做得到的，但整體比C寫的原始碼複雜得多，也不像C這麼直覺，編輯libarm 也是非常麻煩的工作。   
 由於嵌入式系統的code 通常都不會複雜到哪裡去(唔…大概吧)，發揮不出Rust的優勢，我認為比起來還是寫C會有效率得多。

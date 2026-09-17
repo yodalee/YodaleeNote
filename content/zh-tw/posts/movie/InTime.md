@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/intime.jpg)
 
-## 總評：
+## 總評
 
 1/10
 
@@ -20,7 +20,7 @@ series: null
 非看不可  
 <!--more-->
 
-## 細評：
+## 細評
 
 因為室友在看就跟著看了，結果，結局果然鳥掉了
 

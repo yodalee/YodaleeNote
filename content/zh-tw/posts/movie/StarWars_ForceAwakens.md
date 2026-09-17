@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/forceawaken.jpg)
 
-## 總評：
+## 總評
 
 7/10
 
@@ -20,7 +20,7 @@ series: null
 非看不可  
 <!--more-->
 
-## 細評：
+## 細評
 
 期待已久的Star Wars 7 Force Awaken 總算上映，又正好趕上放假立馬去看，不用叫子孫燒給我了XDD  
 

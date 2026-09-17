@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/eclipse.jpg)
 
-## 總評：
+## 總評
 
 8/10
 
@@ -20,7 +20,7 @@ series: null
 **非看不可**  
 <!--more-->
 
-## 細評：
+## 細評
 
 首先先看個廣告，這個廣告對所有當過兵的人想必不陌生
 

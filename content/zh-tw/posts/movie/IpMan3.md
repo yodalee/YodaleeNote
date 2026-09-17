@@ -11,7 +11,7 @@ series: null
 
 ![still](/images/movie/ipman3.jpg)
 
-## 總評：
+## 總評
 
 5/10
 
