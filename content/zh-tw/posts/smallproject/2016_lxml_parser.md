@@ -106,7 +106,7 @@ content = xpathContent(root)
 ```
 以上大概是使用lxml 時，一些減少記憶體用量的技巧，記錄一下希望對大家有幫助。
 
-## 題外話：
+## 題外話
 在寫這篇的過程中，我發現Shell script 的time 其實是一個相當強大的指令，除了時間之外它還能記錄其他有用的數值，像是 memory usage, I/O, IPC call 等等的資訊。
 我的time 是用zsh 下的版本，我也不確定它是哪裡來的，用whereis 找不到，用time --version 也看不到相關資訊，
 但man time 有相關的說明，總之copy and paste from stack overflow，把我的TIMEFMT 變數設定為：

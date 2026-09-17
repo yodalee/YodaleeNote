@@ -60,6 +60,6 @@ git mergetool
 
 用上面的步驟，就可以快速的完成解衝突的工作，做完之後，在下面的合併檔存個檔離開吧。    
 
-## 參考資料：
+## 參考資料
 1. [vim wiki about git vimdiff](http://vim.wikia.com/wiki/A\_better\_Vimdiff\_Git\_mergetool)
 3. vim help:  `:help diff` 

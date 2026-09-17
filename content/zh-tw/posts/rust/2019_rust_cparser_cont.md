@@ -56,7 +56,7 @@ macro 是跟順序有關的，在 mod helper 之後這個 parse\_fail 的 macro 
 
 如果想讓使用 extern crate 的人也能使用這個 macro，就要在定義 macro 的時候在前面加上 `#[macro_export]` 的標籤，每個 macro 都需要單獨 export 才行。  
 
-## 處理 expression 的正確姿勢：
+## 處理 expression 的正確姿勢
 
 如果有看上一篇，會看到我用 PEG 套件 pest 的 precedence climbing 的功能來完成對 expression 的剖析，但其實那是不完整的，
 原因在於我們把的做法是把 expression 直接導向 `unary_expr (op_binary unary_expr)*` 的組合，這樣我們看到 expression，

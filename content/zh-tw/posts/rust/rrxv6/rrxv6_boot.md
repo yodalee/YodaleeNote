@@ -101,7 +101,7 @@ $ rustup target install riscv64imac-unknown-none-elf
 riscv64 沒這麼自動，進去之後要先自己設定好 sp，這是 rust 函式做不到的。
 我們先設定一個專案，做到所謂「作業系統的 Hello World」，也就是一個無窮迴圈。
 
-### Rust code：
+### Rust code
 如先前在 [Rust 裸機程式系列](https://yodalee.me/series/rust-bare-metal-programming/)，先加上一個[空殼的 Rust 程式](https://yodalee.me/2021/06/2021_rust_bare_metal1_setting/)，除了 panic_handler 之外就是一個單純無窮迴圈的 start 函式。
 ```rust
 // src/main.rs
@@ -130,7 +130,7 @@ panic = "abort"
 panic = "abort"
 ```
 
-### .cargo/config：
+### .cargo/config
 
 cargo 設定目標為前述的 riscv64imac-unknown-none-elf，在連結的時候使用 linker script linker.ld：
 ```

@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/beyond.jpg)
 
-## 總評：
+## 總評
 
 7/10
 
@@ -20,7 +20,7 @@ series: null
 非看不可  
 <!--more-->
 
-## 細評：
+## 細評
 
 上周四新世代Star Trek 的第三部，電影第13部浩瀚無垠終於上映，距離上部電影已經過了三年，這裡還有[上集]({{< relref "StarTrek_IntoTheDarkness.md">}})的心得  
 

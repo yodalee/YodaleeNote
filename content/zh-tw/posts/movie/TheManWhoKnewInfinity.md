@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/themanwhoknewinfinity.jpg)
 
-## 總評：
+## 總評
 
 7.5/10
 
@@ -20,7 +20,7 @@ series: null
 非看不可  
 <!--more-->
 
-## 細評：
+## 細評
 
 星期日下午去看了電影**天才無限家 The man who knew infinity**，中譯是二十世紀初數學家Ramanujan 的傳記電影。  
 

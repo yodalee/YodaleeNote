@@ -13,7 +13,7 @@ series: null
 
 這篇[主要參考](http://slides.com/liigo/rust-memory/fullscreen#/)  
 
-## 前言：
+## 前言
 
 pointer是語言上一種常見的實作方法，也是C/Cpp常見的寫法，讓你可以利用指標對資料(某塊記憶體)進行操作，達到極高的操控性。  
 問題是什麼呢？Pointer 讓你直接操控一塊記憶體，相對的，它也會造成空的指標，雙重釋放、未釋放記憶體等不安全
@@ -86,11 +86,11 @@ fn add_one(num: & int) -> int {
 ```
 同時Lifetime 的範圍其實也沒那麼不好懂，大抵上就是scope，一但資源出了scope，未使用的就會被釋放掉。  
 
-## 結語：
+## 結語
 
 Pointer, ownership, lifetime 其實是Rust 不太好搞懂的觀念，其實它就是由編譯器進行嚴格檢查，限制不當使用的C pointer。
 我的感想是，一但設計師適應這樣嚴格檢查，在程式設計階段自然就排除掉C/C++高自由度帶來的那些：可以但是不應該這樣寫的不安全寫法了。  
 
-## 參考資料：
+## 參考資料
 
 [Rust By Example Scoping](https://doc.rust-lang.org/stable/rust-by-example/scope.html)

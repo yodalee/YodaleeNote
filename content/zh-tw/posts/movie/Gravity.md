@@ -10,7 +10,7 @@ series: null
 
 ![still](/images/movie/gravity.jpg)
 
-## 總評：
+## 總評
 
 7/10
 
@@ -20,7 +20,7 @@ series: null
 非看不可  
 <!--more-->
 
-## 細評：
+## 細評
 
 要我用一句話評這部電影，我會說：「這是一部比較接近太空的太空電影」  
 

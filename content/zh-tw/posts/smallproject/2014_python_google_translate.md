@@ -68,7 +68,7 @@ for msg in root.iter('message'):
 ```python
 self.tree.write(filename, xml_declaration=True, encoding="UTF-8", method="html")
 ```
-## 結果：
+## 結果
 
 目前除了輸出時如xml 的DOCTYPE宣告會消失，大致上的功能是可接受的，翻譯800行約100到200個翻譯文的檔案，大約30秒就翻完了，
 這之中可能還有一些是google translate回應的時間，這已經比人工還要快了不少。  

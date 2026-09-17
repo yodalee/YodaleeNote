@@ -9,7 +9,7 @@ tags:
 series: null
 ---
 
-##  緣起：
+##  緣起
 
 這篇文的緣起是這樣的：  
 修了一門課要交作業，要從server上把資料下載下來，剖析資料之後建立模型，把模型回傳給server，server會再產生資料。  
@@ -19,7 +19,7 @@ series: null
 2. 也是最重要的一點，人做容易出錯，出錯就會GG要重做。
 <!--more-->
 
-## 解決方案：
+## 解決方案
 
 經過一些調查，我使用的是python [urllib module](http://docs.python.org/3/howto/urllib2.html)，
 這是個超完整的 python web module，於是就用這個來寫寫看。  
@@ -110,7 +110,7 @@ return h.file.read()
 我只需要下個指令，就能把作業所有需要的檔案都準備完成，打包一下，作業就被秒殺了。
 雖然說我寫python code的時間其實遠超過我手動執行的時間，但整體而言輕鬆很多，這才是working smart！  
 
-## 致謝：
+## 致謝
 
 有關python httplib的使用，感謝AZ Huang同學的提點。  
 作業的部分，感謝Godgodmouse同學的指導。

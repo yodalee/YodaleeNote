@@ -95,7 +95,7 @@ standard delay format (.sdf) 檔，兩者一起模擬才會得到正確結果。
 
 layout 後，整個電路的物理架構也就完成了，為了確保製作晶片的巨大成本不會打水漂，還會有很多工作可以做，包括但不限於：
 
-## Design Rule Check DRC：
+## Design Rule Check DRC
 檢查 layout 是否符合晶圓廠定義的 design rule，例如線寬是否太細？太粗？兩條線是不是太近？  
 隨著製程的進步，Design Rule 也愈變愈麻煩，就我個人所知，從基本製程到先進製程，規則數量可能從幾百上升到數千，
 各種亂七八糟混來混去的規則，檢查的時間也大幅的拉長。如果你覺得你的電腦很快，
@@ -103,7 +103,7 @@ layout 後，整個電路的物理架構也就完成了，為了確保製作晶�
 如果 APR 做得好的話，其實 DRC 不太會有大問題，個人是遇過出現幾個個位數的線繞不出來，最後要用手修 layout 解的，
 但通常這不會發生，畢竟數位 IC 都是幾萬個電晶體，真亂畫幾千個 error 怎麼可能手動解？
 
-## Layout Versus Schematic LVS：
+## Layout Versus Schematic LVS
 比對 Layout 與邏輯閘的 schematic，兩者是否符合，背後的問題簡單說起來就是：
 從 schematic 建出一張圖，與 layout 與的另一張圖，兩者是否為同構 isomorphism。
 
@@ -121,7 +121,7 @@ PEX 是在完成 layout 之後，使用工具抓出元件與接線中間的寄�
 這個 spice 檔以使用模擬器進行 Gate-level simulation，一般來說這步非常的花時間，
 本來以小時計的模擬可能變成以天計，我個人到目前為止是還沒執行過 Gate-level simulation，這部分就跳過。  
 
-## Timing analysis：
+## Timing analysis
 
 layout 完之後，所有走線的延遲都確定了，再次產生 sdf 檔確認晶片的時序都有達到要求。  
 這塊業界的標竿應該是 Synopsys 的 PrimeTime，我因為 layout 使用的 Cadence INNOVUS 已整合 Cadence 的 Tempus，
@@ -130,7 +130,7 @@ layout 完之後，所有走線的延遲都確定了，再次產生 sdf 檔確�
 
 > 晶片不只靠製程的性能，不是只靠 EDA 與設計者的技巧，但是，結果本身就是唯一的真相！
 
-## Power Simulation：
+## Power Simulation
 同樣在走線都擺好之後，也能依照模擬時的資訊，計算出晶片整體的功耗，並搭配 layout 的走線寬度等等，
 確認電源從 pad 一路下到電晶體，壓降都不會高到無法承受。  
 這步我同樣是使用 INNOVUS 整合的功耗分析，搭配模擬產生的 vcd 或 tcf 檔進行功耗分析；

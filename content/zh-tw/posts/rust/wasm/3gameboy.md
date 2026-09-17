@@ -223,9 +223,9 @@ pub fn tick(&mut self) {
 
 這些函式基本上只是 Rust 函式的封裝而已，編寫起來非常簡單。
 
-## javascript 介面：
+## javascript 介面
 
-### html：
+### html
 html 如下，提供上傳檔案用的 input；顯示用的 canvas 跟顯示 log 用的 pre：
 ```html
 <input type="file" id="file-uploader"/>
@@ -233,7 +233,7 @@ html 如下，提供上傳檔案用的 input；顯示用的 canvas 跟顯示 log
 <pre id="gameboy-log"></pre>
 ```
 
-### javascript：
+### javascript
 因為小弟的 javascript 很廢，結果寫 javascript 的時間竟然比寫 rust 的時間還要久…。
 
 開頭我們先定義一些需要的東西：

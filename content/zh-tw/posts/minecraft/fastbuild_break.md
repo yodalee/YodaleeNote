@@ -60,7 +60,7 @@ minecraft裡物品的item max durability值是恆定的，unbreaking只是在增
 {{< youtube qWxviuqtntw >}}
 這個是用gtk-recordMyDesktop錄的，聲音好像比畫面還要慢一點，我也不知道問題在哪lol。    
 
-## 原始碼：
+## 原始碼
 本程式公開所有原始碼，遇到bugs歡迎修改後丟pull request  
 [FastBuild](https://github.com/lc85301/FastBuild)
 
