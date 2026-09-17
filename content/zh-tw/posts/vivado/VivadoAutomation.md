@@ -70,7 +70,13 @@ Add Source 把你的專案的 source code 跟方才新增的兩個 AXI 相關的
 ![Add IP Source](/images/xilinx/Auto002_Addfile.png)
 
 點選 `Tool` -> `Create and Package New IP` -> `Package your current project`  
-IP location 先選用 `origin_dir/ip_repo`，因為在編輯過程中會產生許多額外的檔案，所以先放在暫時位置。  
+
+> 這裡有一個很詭異的點，IP location 不能選在 `origin_dir`，
+> 至少要放在 `origin_dir` 的上一層。  
+{.error}
+
+放在 `origin_dir` 裡面的話，Vivado 會問說要不要把現有的 source code 全部複製到指定的資料夾內，而這個資料夾內的 source 就會跟你 `origin_dir` 中的不一樣。  
+這樣生成的 .tcl 檔就不會指向本來的 source code，會很麻煩。
 
 ![Package Current Project](/images/xilinx/Auto003_PackageCurrent.png)
 
